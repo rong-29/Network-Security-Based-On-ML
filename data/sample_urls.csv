@@ -1,0 +1,11 @@
+url,label
+https://secure-bank.example.com/login,0
+http://free-gift.example.net/claim,1
+http://192.168.1.10/admin,1
+https://www.university.edu.cn/portal,0
+http://login.verify-account.example.org,1
+https://news.example.com/article,0
+http://update-password.example.xyz,1
+https://shop.example.com/cart,0
+http://208.80.152.201/redirect,1
+https://docs.example.com/help,0
